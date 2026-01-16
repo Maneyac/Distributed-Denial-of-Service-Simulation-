@@ -1,0 +1,1 @@
+A firewall that protects a Website by segregating authorized from unauthorized packets and a threat actor that exploits that by flooding the website firewall with false packets to deny users of the service the visit the website for.
